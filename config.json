@@ -1,110 +1,42 @@
 {
   "username": "Rizkislametaryanto2402070",
-  "display_name": "RIZKI",
-  "subtitle_name": "SLAMET ARYANTO",
-  "tagline": "CS student at Purbaya Polytechnic \u2014 web tools, desktop apps & security.",
-  "campus": "Purbaya Polytechnic",
+  "full_name": "Rizki Slamet Aryanto",
+  "role_badge": "Informatics · D3",
+  "status": "Purbaya Polytechnic",
   "location": "Tegal, Indonesia",
+  "bio_line_1": "Informatics Engineering student building web applications, Tauri desktop tools,",
+  "bio_line_2": "and AES-256-GCM web security layers.",
+  "topics": [
+    "full-stack-web",
+    "tauri-desktop",
+    "web-security",
+    "ui-engineering"
+  ],
   "portrait_path": "assets/source/portrait.jpg",
-  "accent_preset": "studio-graphite",
-  "about_commits": [
+  "extra_tools": ["git", "figma"],
+  "fallback_focus": [
     {
-      "hash": "a9f4c21",
-      "ref": "(HEAD -> main)",
-      "message": "shipping AES-256-GCM + HMAC blind index for web data protection",
-      "date": "now"
+      "title": "purbayalog-dekstop",
+      "detail": "Internship activity tracker built with Tauri v2 & JavaScript",
+      "tag": "recent"
     },
     {
-      "hash": "7e3b109",
-      "ref": "",
-      "message": "built PurbayaLog desktop tracker in Tauri v2 with vanilla JS",
-      "date": "2026"
+      "title": "sistem-data-harian-produksi",
+      "detail": "Sistem pencatatan data harian produksi",
+      "tag": "recent"
     },
     {
-      "hash": "4d82a5f",
-      "ref": "",
-      "message": "shipped delivery-note, production portal & face-auth PWA at BJT",
-      "date": "2025"
+      "title": "data-santri",
+      "detail": "Academic & santri data management system",
+      "tag": "recent"
     },
     {
-      "hash": "2c19e04",
-      "ref": "",
-      "message": "redesigned SIAKAD Pondok Pesantren An Nur Slawi from scratch",
-      "date": "2025"
-    },
-    {
-      "hash": "0a71b88",
-      "ref": "",
-      "message": "init: started Informatics Engineering at Purbaya Polytechnic",
-      "date": "2024"
+      "title": "ujikom-app",
+      "detail": "Competency assessment web application",
+      "tag": "recent"
     }
   ],
-  "stack": [
-    {
-      "id": "javascript",
-      "name": "JavaScript"
-    },
-    {
-      "id": "typescript",
-      "name": "TypeScript"
-    },
-    {
-      "id": "python",
-      "name": "Python"
-    },
-    {
-      "id": "html5",
-      "name": "HTML5"
-    },
-    {
-      "id": "css3",
-      "name": "CSS3"
-    },
-    {
-      "id": "react",
-      "name": "React"
-    },
-    {
-      "id": "tailwind",
-      "name": "Tailwind"
-    },
-    {
-      "id": "vite",
-      "name": "Vite"
-    },
-    {
-      "id": "django",
-      "name": "Django"
-    },
-    {
-      "id": "nodejs",
-      "name": "Node.js"
-    },
-    {
-      "id": "tauri",
-      "name": "Tauri"
-    },
-    {
-      "id": "rust",
-      "name": "Rust"
-    },
-    {
-      "id": "mysql",
-      "name": "MySQL"
-    },
-    {
-      "id": "git",
-      "name": "Git"
-    },
-    {
-      "id": "figma",
-      "name": "Figma"
-    },
-    {
-      "id": "linux",
-      "name": "Linux"
-    }
-  ],
+  "fallback_stack": ["javascript", "python", "html5", "css3", "php", "rust", "tauri", "git", "figma"],
   "socials": [
     {
       "id": "github",
@@ -130,48 +62,6 @@
       "id": "instagram",
       "label": "Instagram",
       "url": "https://instagram.com/your-username"
-    }
-  ],
-  "fallback_projects": [
-    {
-      "name": "Rizkislametaryanto2402070",
-      "description": "Contribution-square animated GitHub profile with daily GraphQL sync & dual themes.",
-      "languages": [
-        "Python",
-        "SVG",
-        "Actions"
-      ],
-      "url": "https://github.com/Rizkislametaryanto2402070/Rizkislametaryanto2402070"
-    },
-    {
-      "name": "purbayalog",
-      "description": "Lightweight internship logbook desktop app built with Tauri v2 and zero-bloat JS.",
-      "languages": [
-        "TypeScript",
-        "Rust",
-        "Tauri"
-      ],
-      "url": "https://github.com/Rizkislametaryanto2402070"
-    },
-    {
-      "name": "siakad-annur",
-      "description": "Academic information system and mobile-first portal for Pondok Pesantren An Nur.",
-      "languages": [
-        "JavaScript",
-        "CSS",
-        "HTML"
-      ],
-      "url": "https://github.com/Rizkislametaryanto2402070"
-    },
-    {
-      "name": "aes256-blind-index",
-      "description": "Sensitive web field encryption layer using AES-256-GCM and HMAC blind indexing.",
-      "languages": [
-        "Python",
-        "Django",
-        "Security"
-      ],
-      "url": "https://github.com/Rizkislametaryanto2402070"
     }
   ]
 }

@@ -1,8 +1,15 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="160" height="44" viewBox="0 0 160 44" role="img" aria-label="LinkedIn">
+<svg xmlns="http://www.w3.org/2000/svg" width="148" height="34" viewBox="0 0 148 34" role="img" aria-label="LinkedIn">
   <style>
-    text { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+    @keyframes enterBtn {
+      from { opacity: 0; transform: translateY(4px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .btn { animation: enterBtn 0.4s cubic-bezier(.22,.9,.36,1) 0.57s both; }
+    .ui { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans", Helvetica, Arial, sans-serif; }
   </style>
-  <rect x="0.5" y="0.5" width="159" height="43" rx="9" fill="#ffffff" stroke="#d0d5db"/>
-  <g style="color:#222629"><rect x="14" y="14" width="16" height="16" rx="3" fill="none" stroke="currentColor" stroke-width="1.6"/><text x="22" y="26" fill="currentColor" font-size="10" font-weight="800" text-anchor="middle">in</text></g>
-  <text x="42" y="26" fill="#1c1f22" font-size="12.2" font-weight="600">LinkedIn</text>
+  <g class="btn">
+    <rect x="0.5" y="0.5" width="147" height="33" rx="6" fill="#f6f8fa" stroke="#d0d7de"/>
+    <g style="color:#656d76"><rect x="13" y="10" width="14" height="14" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.4"/><text x="20" y="20.5" fill="currentColor" font-size="9" font-weight="700" text-anchor="middle">in</text></g>
+    <text x="38" y="21.2" fill="#1f2328" font-size="12" font-weight="600" class="ui">LinkedIn</text>
+  </g>
 </svg>
