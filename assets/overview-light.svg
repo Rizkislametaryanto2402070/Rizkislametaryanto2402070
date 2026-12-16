@@ -31,32 +31,32 @@
       <circle cx="26" cy="62" r="4" fill="#ffffff" stroke="#656d76" stroke-width="1.6"/>
       <text x="42" y="66" fill="#0969da" font-size="13.2" font-weight="600" class="ui">purbayalog-dekstop</text>
       <rect x="420" y="53" width="50" height="19" rx="9.5" fill="#f6f8fa" stroke="#d0d7de"/>
-      <text x="445" y="66" fill="#656d76" font-size="10.2" text-anchor="middle" class="mono">recent</text>
-      <text x="42" y="83" fill="#656d76" font-size="11.8" class="ui">Internship activity tracker built with Tauri v2 &amp; JavaScript</text>
+      <text x="445" y="66" fill="#656d76" font-size="10.2" text-anchor="middle" class="mono">Dec 09</text>
+      <text x="42" y="83" fill="#656d76" font-size="11.8" class="ui">chore: naikkan versi aplikasi ke 1.1.0</text>
     </g>
     <g style="animation: enterItem 0.45s cubic-bezier(.22,.9,.36,1) 0.33s both;">
       <line x1="26" y1="116" x2="26" y2="146" stroke="#d0d7de" stroke-width="1.5"/>
       <circle cx="26" cy="108" r="4" fill="#ffffff" stroke="#656d76" stroke-width="1.6"/>
-      <text x="42" y="112" fill="#0969da" font-size="13.2" font-weight="600" class="ui">sistem-data-harian-produksi</text>
+      <text x="42" y="112" fill="#0969da" font-size="13.2" font-weight="600" class="ui">bjt-surat-jalan-releases</text>
       <rect x="420" y="99" width="50" height="19" rx="9.5" fill="#f6f8fa" stroke="#d0d7de"/>
-      <text x="445" y="112" fill="#656d76" font-size="10.2" text-anchor="middle" class="mono">recent</text>
-      <text x="42" y="129" fill="#656d76" font-size="11.8" class="ui">Sistem pencatatan data harian produksi</text>
+      <text x="445" y="112" fill="#656d76" font-size="10.2" text-anchor="middle" class="mono">Nov 24</text>
+      <text x="42" y="129" fill="#656d76" font-size="11.8" class="ui">Create README.md</text>
     </g>
     <g style="animation: enterItem 0.45s cubic-bezier(.22,.9,.36,1) 0.41s both;">
       <line x1="26" y1="162" x2="26" y2="192" stroke="#d0d7de" stroke-width="1.5"/>
       <circle cx="26" cy="154" r="4" fill="#ffffff" stroke="#656d76" stroke-width="1.6"/>
       <text x="42" y="158" fill="#0969da" font-size="13.2" font-weight="600" class="ui">data-santri</text>
       <rect x="420" y="145" width="50" height="19" rx="9.5" fill="#f6f8fa" stroke="#d0d7de"/>
-      <text x="445" y="158" fill="#656d76" font-size="10.2" text-anchor="middle" class="mono">recent</text>
-      <text x="42" y="175" fill="#656d76" font-size="11.8" class="ui">Academic &amp; santri data management system</text>
+      <text x="445" y="158" fill="#656d76" font-size="10.2" text-anchor="middle" class="mono">Nov 13</text>
+      <text x="42" y="175" fill="#656d76" font-size="11.8" class="ui">Update README.md</text>
     </g>
     <g style="animation: enterItem 0.45s cubic-bezier(.22,.9,.36,1) 0.49s both;">
       
       <circle cx="26" cy="200" r="4" fill="#ffffff" stroke="#656d76" stroke-width="1.6"/>
-      <text x="42" y="204" fill="#0969da" font-size="13.2" font-weight="600" class="ui">ujikom-app</text>
+      <text x="42" y="204" fill="#0969da" font-size="13.2" font-weight="600" class="ui">magang-log</text>
       <rect x="420" y="191" width="50" height="19" rx="9.5" fill="#f6f8fa" stroke="#d0d7de"/>
-      <text x="445" y="204" fill="#656d76" font-size="10.2" text-anchor="middle" class="mono">recent</text>
-      <text x="42" y="221" fill="#656d76" font-size="11.8" class="ui">Competency assessment web application</text>
+      <text x="445" y="204" fill="#656d76" font-size="10.2" text-anchor="middle" class="mono">Nov 10</text>
+      <text x="42" y="221" fill="#656d76" font-size="11.8" class="ui">Versi awal MagangLog</text>
     </g>
   </g>
 
@@ -65,10 +65,10 @@
     <path d="M508 0.5 H844 A5.5 5.5 0 0 1 849.5 6 V35 H502.5 V6 A5.5 5.5 0 0 1 508 0.5 Z" fill="#f6f8fa" stroke="#d0d7de"/>
     <line x1="502.5" y1="35" x2="849.5" y2="35" stroke="#d0d7de"/>
     <text x="520" y="22" fill="#1f2328" font-size="12.5" font-weight="600" class="ui">Languages &amp; Activity</text>
-    <text x="832" y="22" fill="#656d76" font-size="11" text-anchor="end" class="ui">Overview · Dec 16, 2026</text>
-    <text x="520" y="62" fill="#1f2328" font-size="16" font-weight="600" class="ui">66</text><text x="520" y="77" fill="#656d76" font-size="11.2" class="ui">Contributions</text><text x="682" y="62" fill="#1f2328" font-size="16" font-weight="600" class="ui">10</text><text x="682" y="77" fill="#656d76" font-size="11.2" class="ui">Public Repos</text><text x="520" y="102" fill="#1f2328" font-size="16" font-weight="600" class="ui">7</text><text x="520" y="117" fill="#656d76" font-size="11.2" class="ui">Total Stars</text><text x="682" y="102" fill="#1f2328" font-size="16" font-weight="600" class="ui">4</text><text x="682" y="117" fill="#656d76" font-size="11.2" class="ui">Pull Requests</text>
+    <text x="832" y="22" fill="#656d76" font-size="11" text-anchor="end" class="ui">Synced · Dec 16, 2026</text>
+    <text x="520" y="62" fill="#1f2328" font-size="16" font-weight="600" class="ui">39</text><text x="520" y="77" fill="#656d76" font-size="11.2" class="ui">Contributions</text><text x="682" y="62" fill="#1f2328" font-size="16" font-weight="600" class="ui">7</text><text x="682" y="77" fill="#656d76" font-size="11.2" class="ui">Public Repos</text><text x="520" y="102" fill="#1f2328" font-size="16" font-weight="600" class="ui">8</text><text x="520" y="117" fill="#656d76" font-size="11.2" class="ui">Total Stars</text><text x="682" y="102" fill="#1f2328" font-size="16" font-weight="600" class="ui">0</text><text x="682" y="117" fill="#656d76" font-size="11.2" class="ui">Pull Requests</text>
     <line x1="520" y1="132" x2="832" y2="132" stroke="#d8dee4"/>
-    <g clip-path="url(#langBarClip)"><rect x="520.0" y="148" width="136.4" height="8" fill="#f1e05a"/><rect x="657.9" y="148" width="75.9" height="8" fill="#3572A5"/><rect x="735.3" y="148" width="37.8" height="8" fill="#e34c26"/><rect x="774.6" y="148" width="27.8" height="8" fill="#563d7c"/><rect x="803.9" y="148" width="16.0" height="8" fill="#4F5D95"/><rect x="821.4" y="148" width="10.6" height="8" fill="#dea584"/></g>
-    <circle cx="524" cy="172.5" r="4" fill="#f1e05a"/><text x="534" y="176" fill="#1f2328" font-size="11.8" font-weight="600" class="ui">JavaScript</text><text x="666" y="176" fill="#656d76" font-size="11.2" text-anchor="end" class="ui">44.2%</text><circle cx="686" cy="172.5" r="4" fill="#3572A5"/><text x="696" y="176" fill="#1f2328" font-size="11.8" font-weight="600" class="ui">Python</text><text x="828" y="176" fill="#656d76" font-size="11.2" text-anchor="end" class="ui">24.8%</text><circle cx="524" cy="193.5" r="4" fill="#e34c26"/><text x="534" y="197" fill="#1f2328" font-size="11.8" font-weight="600" class="ui">HTML</text><text x="666" y="197" fill="#656d76" font-size="11.2" text-anchor="end" class="ui">12.6%</text><circle cx="686" cy="193.5" r="4" fill="#563d7c"/><text x="696" y="197" fill="#1f2328" font-size="11.8" font-weight="600" class="ui">CSS</text><text x="828" y="197" fill="#656d76" font-size="11.2" text-anchor="end" class="ui">9.4%</text><circle cx="524" cy="214.5" r="4" fill="#4F5D95"/><text x="534" y="218" fill="#1f2328" font-size="11.8" font-weight="600" class="ui">PHP</text><text x="666" y="218" fill="#656d76" font-size="11.2" text-anchor="end" class="ui">5.6%</text><circle cx="686" cy="214.5" r="4" fill="#dea584"/><text x="696" y="218" fill="#1f2328" font-size="11.8" font-weight="600" class="ui">Rust</text><text x="828" y="218" fill="#656d76" font-size="11.2" text-anchor="end" class="ui">3.4%</text>
+    <g clip-path="url(#langBarClip)"><rect x="520.0" y="148" width="279.6" height="8" fill="#f1e05a"/><rect x="801.1" y="148" width="17.2" height="8" fill="#663399"/><rect x="819.8" y="148" width="6.9" height="8" fill="#3572A5"/><rect x="828.3" y="148" width="1.0" height="8" fill="#4F5D95"/><rect x="829.8" y="148" width="1.0" height="8" fill="#e34c26"/><rect x="831.1" y="148" width="1.0" height="8" fill="#f7523f"/></g>
+    <circle cx="524" cy="172.5" r="4" fill="#f1e05a"/><text x="534" y="176" fill="#1f2328" font-size="11.8" font-weight="600" class="ui">JavaScript</text><text x="666" y="176" fill="#656d76" font-size="11.2" text-anchor="end" class="ui">90.0%</text><circle cx="686" cy="172.5" r="4" fill="#663399"/><text x="696" y="176" fill="#1f2328" font-size="11.8" font-weight="600" class="ui">CSS</text><text x="828" y="176" fill="#656d76" font-size="11.2" text-anchor="end" class="ui">6.0%</text><circle cx="524" cy="193.5" r="4" fill="#3572A5"/><text x="534" y="197" fill="#1f2328" font-size="11.8" font-weight="600" class="ui">Python</text><text x="666" y="197" fill="#656d76" font-size="11.2" text-anchor="end" class="ui">2.7%</text><circle cx="686" cy="193.5" r="4" fill="#4F5D95"/><text x="696" y="197" fill="#1f2328" font-size="11.8" font-weight="600" class="ui">PHP</text><text x="828" y="197" fill="#656d76" font-size="11.2" text-anchor="end" class="ui">0.5%</text><circle cx="524" cy="214.5" r="4" fill="#e34c26"/><text x="534" y="218" fill="#1f2328" font-size="11.8" font-weight="600" class="ui">HTML</text><text x="666" y="218" fill="#656d76" font-size="11.2" text-anchor="end" class="ui">0.4%</text><circle cx="686" cy="214.5" r="4" fill="#f7523f"/><text x="696" y="218" fill="#1f2328" font-size="11.8" font-weight="600" class="ui">Blade</text><text x="828" y="218" fill="#656d76" font-size="11.2" text-anchor="end" class="ui">0.3%</text>
   </g>
 </svg>
