@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="44" viewBox="0 0 160 44" role="img" aria-label="Email">
+  <style>
+    text { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+  </style>
+  <rect x="0.5" y="0.5" width="159" height="43" rx="9" fill="#ffffff" stroke="#d0d5db"/>
+  <g style="color:#222629"><path d="M14 16h16a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1H14a1 1 0 0 1-1-1V17a1 1 0 0 1 1-1zm8 6.5L30 17H14l8 5.5z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></g>
+  <text x="42" y="26" fill="#1c1f22" font-size="12.2" font-weight="600">Email</text>
+</svg>

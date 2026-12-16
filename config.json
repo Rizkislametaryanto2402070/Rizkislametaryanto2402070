@@ -1,0 +1,177 @@
+{
+  "username": "Rizkislametaryanto2402070",
+  "display_name": "RIZKI",
+  "subtitle_name": "SLAMET ARYANTO",
+  "tagline": "CS student at Purbaya Polytechnic \u2014 web tools, desktop apps & security.",
+  "campus": "Purbaya Polytechnic",
+  "location": "Tegal, Indonesia",
+  "portrait_path": "assets/source/portrait.jpg",
+  "accent_preset": "studio-graphite",
+  "about_commits": [
+    {
+      "hash": "a9f4c21",
+      "ref": "(HEAD -> main)",
+      "message": "shipping AES-256-GCM + HMAC blind index for web data protection",
+      "date": "now"
+    },
+    {
+      "hash": "7e3b109",
+      "ref": "",
+      "message": "built PurbayaLog desktop tracker in Tauri v2 with vanilla JS",
+      "date": "2026"
+    },
+    {
+      "hash": "4d82a5f",
+      "ref": "",
+      "message": "shipped delivery-note, production portal & face-auth PWA at BJT",
+      "date": "2025"
+    },
+    {
+      "hash": "2c19e04",
+      "ref": "",
+      "message": "redesigned SIAKAD Pondok Pesantren An Nur Slawi from scratch",
+      "date": "2025"
+    },
+    {
+      "hash": "0a71b88",
+      "ref": "",
+      "message": "init: started Informatics Engineering at Purbaya Polytechnic",
+      "date": "2024"
+    }
+  ],
+  "stack": [
+    {
+      "id": "javascript",
+      "name": "JavaScript"
+    },
+    {
+      "id": "typescript",
+      "name": "TypeScript"
+    },
+    {
+      "id": "python",
+      "name": "Python"
+    },
+    {
+      "id": "html5",
+      "name": "HTML5"
+    },
+    {
+      "id": "css3",
+      "name": "CSS3"
+    },
+    {
+      "id": "react",
+      "name": "React"
+    },
+    {
+      "id": "tailwind",
+      "name": "Tailwind"
+    },
+    {
+      "id": "vite",
+      "name": "Vite"
+    },
+    {
+      "id": "django",
+      "name": "Django"
+    },
+    {
+      "id": "nodejs",
+      "name": "Node.js"
+    },
+    {
+      "id": "tauri",
+      "name": "Tauri"
+    },
+    {
+      "id": "rust",
+      "name": "Rust"
+    },
+    {
+      "id": "mysql",
+      "name": "MySQL"
+    },
+    {
+      "id": "git",
+      "name": "Git"
+    },
+    {
+      "id": "figma",
+      "name": "Figma"
+    },
+    {
+      "id": "linux",
+      "name": "Linux"
+    }
+  ],
+  "socials": [
+    {
+      "id": "github",
+      "label": "GitHub",
+      "url": "https://github.com/Rizkislametaryanto2402070"
+    },
+    {
+      "id": "email",
+      "label": "Email",
+      "url": "mailto:rizkislametaryanto@gmail.com"
+    },
+    {
+      "id": "fliphtml5",
+      "label": "FlipHTML5",
+      "url": "https://fliphtml5.com/id/home/lrdjq"
+    },
+    {
+      "id": "linkedin",
+      "label": "LinkedIn",
+      "url": "https://linkedin.com/in/your-username"
+    },
+    {
+      "id": "instagram",
+      "label": "Instagram",
+      "url": "https://instagram.com/your-username"
+    }
+  ],
+  "fallback_projects": [
+    {
+      "name": "Rizkislametaryanto2402070",
+      "description": "Contribution-square animated GitHub profile with daily GraphQL sync & dual themes.",
+      "languages": [
+        "Python",
+        "SVG",
+        "Actions"
+      ],
+      "url": "https://github.com/Rizkislametaryanto2402070/Rizkislametaryanto2402070"
+    },
+    {
+      "name": "purbayalog",
+      "description": "Lightweight internship logbook desktop app built with Tauri v2 and zero-bloat JS.",
+      "languages": [
+        "TypeScript",
+        "Rust",
+        "Tauri"
+      ],
+      "url": "https://github.com/Rizkislametaryanto2402070"
+    },
+    {
+      "name": "siakad-annur",
+      "description": "Academic information system and mobile-first portal for Pondok Pesantren An Nur.",
+      "languages": [
+        "JavaScript",
+        "CSS",
+        "HTML"
+      ],
+      "url": "https://github.com/Rizkislametaryanto2402070"
+    },
+    {
+      "name": "aes256-blind-index",
+      "description": "Sensitive web field encryption layer using AES-256-GCM and HMAC blind indexing.",
+      "languages": [
+        "Python",
+        "Django",
+        "Security"
+      ],
+      "url": "https://github.com/Rizkislametaryanto2402070"
+    }
+  ]
+}
